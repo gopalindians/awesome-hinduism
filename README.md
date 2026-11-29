@@ -50,6 +50,7 @@ A concise, curated list of noteworthy resources for **Sanātana Dharma** (Hindui
 
 - [Drik Pañcāṅg](https://www.drikpanchang.com/) — pañcāṅga, festivals, and muhūrta for many Indian cities.
 - [Hindu calendar](https://en.wikipedia.org/wiki/Hindu_calendar) — how lunar/solar systems and months relate to festivals.
+- [Pocket Jyotish](https://pocketjyotish.in/) — free Hindi and English Vedic pañcāṅga, kundli, and kundli milan, powered by the open-source pj-engine calculation library.
 
 ## Organizations
 
