@@ -50,6 +50,7 @@ A concise, curated list of noteworthy resources for **Sanātana Dharma** (Hindui
 
 - [Drik Pañcāṅg](https://www.drikpanchang.com/) — pañcāṅga, festivals, and muhūrta for many Indian cities.
 - [Hindu calendar](https://en.wikipedia.org/wiki/Hindu_calendar) — how lunar/solar systems and months relate to festivals.
+- [Kalimath Astrology](https://kalimathastrology.com/free-astrology-tools/) — free Vedic astrology calculators using the Lahiri sidereal system, with no login required.
 
 ## Organizations
 
